@@ -53,7 +53,7 @@ With a Premium account, you get:
 - AI assistant hints and tasks from real interviews at leading companies;
 - the ability to issue personalized certificates.
 
-Premium is active for 6 months from the date of purchase. All progress made before upgrading is saved and counts toward your certificates. When Premium expires, your account returns to the free plan, while your progress and previously issued certificates remain available.
+Premium is active for 3 or 12 months from the date of purchase; you choose the period at checkout. All progress made before upgrading is saved and counts toward your certificates. When Premium expires, your account returns to the free plan, while your progress and previously issued certificates remain available.
 
 Purchasing Premium also supports the development of SQL Academy and helps us create new learning materials and features.
 
