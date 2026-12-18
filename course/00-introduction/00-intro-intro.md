@@ -63,9 +63,9 @@ The trainer certificate confirms that you have not only studied the theory but c
 
 The certificate becomes available after you independently solve 40 tasks in the **<a href="https://sql-academy.org/en/trainer" target="_blank">Trainer</a>**. Tasks for which you viewed a ready-made solution do not count.
 
-You can track the number of independently solved tasks using the progress bar in the trainer.
+You can track the number of independently solved tasks in the “Path to the certificate” block in the trainer.
 
-![Progress bar before receiving a certificate](https://sql-academy.org/static/guidePage/intro-intro/progress_bar_en.jpg)
+![The “Path to the certificate” block in the trainer](https://sql-academy.org/static/guidePage/intro-intro/progress_bar_en.jpg)
 
 You can open the completed certificate using its public link or download it as a PDF. Once issued, it will remain in your profile permanently, even after your Premium account expires.
 
